@@ -1,0 +1,4 @@
+# E-Commerce Database Management System
+- Designed and implemented a relational database system for an E-Commerce Management System to handle end-to-end online shopping operations including customer management, product catalog, shopping cart, order processing, payments, shipping, reviews, and returns.
+- Created 15+ normalized tables covering both master and transactional data such as customers, products, categories, suppliers, carts, orders, payments, shipping, discounts, wishlists, and returns, with appropriate primary keys, foreign key constraints, and data integrity rules.
+- Developed advanced SQL queries, views, stored procedures, and functions using joins, subqueries, aggregate functions, and grouping to generate sales reports, customer purchase history, inventory analysis, product ratings, supplier performance, revenue trends, and order status tracking.
