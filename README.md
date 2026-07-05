@@ -14,8 +14,6 @@ This project focuses on:
 - Relational Database Management
 - SQL Query Optimization
 
-This project is ideal for showcasing **MySQL, SQL, and Database Management** skills for internships, placements, and portfolio projects.
-
 ---
 
 ## ✨ Features
@@ -203,11 +201,11 @@ Run SQL queries to generate reports and perform analytics.
 
 ## 👨‍💻 Author
 
-**Balakamatchi S.**
+**Balakamatchi S**
 
-Computer Science Engineering Student
+B.E. Computer Science Engineering Student
 
-Interested in SQL, Database Management, MERN Stack, and Full Stack Development.
+CSI COLLEGE OF ENGINEERING, KETTI
 
 ---
 
