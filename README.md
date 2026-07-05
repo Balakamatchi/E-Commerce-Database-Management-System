@@ -203,7 +203,7 @@ Run SQL queries to generate reports and perform analytics.
 
 **Balakamatchi S**
 
-B.E. Computer Science Engineering Student
+B.E. Computer Science and Engineering 
 
 CSI COLLEGE OF ENGINEERING, KETTI
 
